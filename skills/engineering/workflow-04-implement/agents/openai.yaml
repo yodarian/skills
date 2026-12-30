@@ -1,0 +1,5 @@
+interface:
+  display_name: "Workflow 04: Implement"
+  short_description: "Implement tickets one at a time with TDD and review"
+policy:
+  allow_implicit_invocation: false
