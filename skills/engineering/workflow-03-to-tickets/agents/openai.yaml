@@ -1,0 +1,5 @@
+interface:
+  display_name: "Workflow 03: To Tickets"
+  short_description: "Break a spec into small dependency-aware tickets"
+policy:
+  allow_implicit_invocation: false
