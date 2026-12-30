@@ -1,0 +1,5 @@
+interface:
+  display_name: "Architecture Review"
+  short_description: "Find deepening opportunities and report them in HTML"
+policy:
+  allow_implicit_invocation: false
