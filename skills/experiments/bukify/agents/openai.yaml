@@ -1,0 +1,5 @@
+interface:
+  display_name: "Bukify"
+  short_description: "Turn readable PHP loops into absurd array callback chains"
+policy:
+  allow_implicit_invocation: false
