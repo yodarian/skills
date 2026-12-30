@@ -1,0 +1,5 @@
+interface:
+  display_name: "TDR Candidate Analysis"
+  short_description: "Identify candidates for technical debt reports"
+policy:
+  allow_implicit_invocation: false
