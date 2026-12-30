@@ -1,0 +1,5 @@
+interface:
+  display_name: "Workflow 01: Shared Understanding With Docs"
+  short_description: "Interview while recording glossary terms and design decisions"
+policy:
+  allow_implicit_invocation: false
