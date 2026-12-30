@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Glossary"
+  short_description: "Turn conversation terms into reviewed glossary entries"
+policy:
+  allow_implicit_invocation: false
