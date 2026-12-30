@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hexagonal Architecture Refactor"
+  short_description: "Plan a hexagonal refactor for legacy code"
+policy:
+  allow_implicit_invocation: false
