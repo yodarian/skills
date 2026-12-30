@@ -1,0 +1,5 @@
+interface:
+  display_name: "Handover"
+  short_description: "Write a handover document for the next agent session"
+policy:
+  allow_implicit_invocation: false
