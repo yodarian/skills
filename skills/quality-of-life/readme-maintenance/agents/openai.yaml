@@ -1,0 +1,5 @@
+interface:
+  display_name: "README Maintenance"
+  short_description: "Create or refresh an accurate project README"
+policy:
+  allow_implicit_invocation: false
