@@ -1,0 +1,5 @@
+interface:
+  display_name: "Workflow 05: Improve"
+  short_description: "Review a session and improve skills, checks, and docs"
+policy:
+  allow_implicit_invocation: false
