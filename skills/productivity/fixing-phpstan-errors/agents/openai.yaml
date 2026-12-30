@@ -1,0 +1,5 @@
+interface:
+  display_name: "Fixing PHPStan Errors"
+  short_description: "Fix PHPStan findings until the analysis is clean"
+policy:
+  allow_implicit_invocation: true
