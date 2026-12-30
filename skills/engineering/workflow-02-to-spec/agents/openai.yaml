@@ -1,0 +1,5 @@
+interface:
+  display_name: "Workflow 02: To Spec"
+  short_description: "Turn confirmed understanding into an implementation spec"
+policy:
+  allow_implicit_invocation: false
