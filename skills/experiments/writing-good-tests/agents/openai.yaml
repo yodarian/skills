@@ -1,0 +1,5 @@
+interface:
+  display_name: "Writing Good Tests"
+  short_description: "Write and review PHPUnit tests against project rules"
+policy:
+  allow_implicit_invocation: false
