@@ -1,0 +1,5 @@
+interface:
+  display_name: "Waldofy"
+  short_description: "Turn array callbacks back into readable foreach loops"
+policy:
+  allow_implicit_invocation: false
