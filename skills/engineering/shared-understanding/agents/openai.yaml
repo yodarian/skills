@@ -1,0 +1,5 @@
+interface:
+  display_name: "Shared Understanding"
+  short_description: "Reach shared understanding one question at a time"
+policy:
+  allow_implicit_invocation: false
