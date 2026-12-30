@@ -1,0 +1,5 @@
+interface:
+  display_name: "Regenerate composer.lock"
+  short_description: "Rebuild composer.lock from base branch plus composer.json changes"
+policy:
+  allow_implicit_invocation: true
