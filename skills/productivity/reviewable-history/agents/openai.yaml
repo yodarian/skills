@@ -1,0 +1,5 @@
+interface:
+  display_name: "Reviewable history"
+  short_description: "Rewrite branch commits into reviewable slices"
+policy:
+  allow_implicit_invocation: false
