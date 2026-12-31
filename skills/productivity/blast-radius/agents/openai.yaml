@@ -1,0 +1,5 @@
+interface:
+  display_name: "Blast Radius"
+  short_description: "Assess merge danger and affected surfaces"
+policy:
+  allow_implicit_invocation: false
