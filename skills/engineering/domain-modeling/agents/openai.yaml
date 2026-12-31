@@ -1,0 +1,5 @@
+interface:
+  display_name: "Domain Modeling"
+  short_description: "Sharpen terminology and record durable design decisions"
+policy:
+  allow_implicit_invocation: true
