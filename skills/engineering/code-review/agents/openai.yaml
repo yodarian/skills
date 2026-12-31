@@ -1,0 +1,5 @@
+interface:
+  display_name: "Code Review"
+  short_description: "Review changes since a fixed point on Standards and Spec axes"
+policy:
+  allow_implicit_invocation: true
