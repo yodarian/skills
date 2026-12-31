@@ -1,0 +1,5 @@
+interface:
+  display_name: "What Now"
+  short_description: "Recommend the next skill or workflow step"
+policy:
+  allow_implicit_invocation: false
