@@ -1,0 +1,5 @@
+interface:
+  display_name: "WTF"
+  short_description: "Restate the last output in plain language"
+policy:
+  allow_implicit_invocation: false
