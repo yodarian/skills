@@ -1,0 +1,9 @@
+# Skills kept as published upstream. Aligning their tables would diverge from the source text.
+skills/engineering/code-review/
+skills/engineering/domain-modeling/
+skills/engineering/test-driven-development/SKILL.md
+skills/engineering/test-driven-development/tests.md
+skills/engineering/test-driven-development/mocking.md
+skills/productivity/writing-for-agents/
+skills/quality-of-life/show-me/SKILL.md
+skills/quality-of-life/unslop/SKILL.md
