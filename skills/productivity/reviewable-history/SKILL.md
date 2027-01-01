@@ -85,4 +85,13 @@ Report:
 - a table of the new commits;
 - the backup tag;
 - the push command `git push --force-with-lease`;
-- the largest commit and why it stays that size.
+- the largest commit and why it stays that size;
+- the commands to verify manually, with the real backup tag and base filled in. Print them in a code block, and only for this rewrite's backup tag:
+
+```bash
+git diff --stat <backup-tag> HEAD                                  # no output = identical
+git diff --quiet <backup-tag> HEAD && echo IDENTICAL
+git rev-parse <backup-tag>^{tree} HEAD^{tree}                      # hashes must match
+git log --oneline <base>..<backup-tag>                             # old history
+git log --oneline <base>..HEAD                                     # new history
+```
