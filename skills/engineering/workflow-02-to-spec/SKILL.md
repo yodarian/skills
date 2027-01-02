@@ -18,8 +18,8 @@ interview, invent unresolved product decisions, or begin implementation.
 
 ## Check the handoff
 
-Read the saved statement of intent at
-`<home-repo>/.scratch/<projectname>/<slug>/intent.md`, resolved glossary terms, relevant ADRs,
+Read the confirmed shared understanding from the conversation, resolved
+glossary terms, relevant ADRs,
 questionnaires, and questionnaire answers. Inspect the repository enough to
 understand current behavior, existing seams, conventions, and testing prior
 art.

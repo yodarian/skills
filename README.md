@@ -117,7 +117,7 @@ Skills I use daily for code work.
 **User-invoked**
 
 - **[shared-understanding](./skills/engineering/shared-understanding/SKILL.md)**:
-  Reach shared understanding one question at a time, with numeric confidence and a saved intent, before planning or
+  Reach shared understanding in rounds of questions with recommended answers before planning or
   implementation.
 - **[workflow-01-shared-understanding-with-docs](./skills/engineering/workflow-01-shared-understanding-with-docs/SKILL.md)**:
   Run the interview while recording glossary terms and durable design

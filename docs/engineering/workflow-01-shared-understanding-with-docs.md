@@ -1,7 +1,7 @@
 ## What it does
 
 `workflow-01-shared-understanding-with-docs` runs `shared-understanding` for the
-one-question-at-a-time interview and the saved intent, then calls
+interview in rounds of questions, then calls
 `domain-modeling` to update the glossary and capture qualifying architectural
 decisions.
 
@@ -11,11 +11,10 @@ Invoke this user-started skill when shared understanding and durable project
 documentation need to develop together.
 
 Use `shared-understanding` instead when the interview should produce only a confirmed
-statement of intent.
+shared understanding.
 
 Resolve the target project root separately from the Home Repo before starting.
-Save the temporary confirmed intent under
-`<home-repo>/.scratch/<projectname>/<slug>/intent.md`, write the glossary at
+Write the glossary at
 `<project-root>/GLOSSARY.md`, and write ADRs under
 `<home-repo>/docs/<projectname>/adr/`.
 
@@ -29,7 +28,8 @@ starts.
 
 **Does this ask questions in batches?**
 
-No. The composed interview still asks exactly one focused question at a time.
+Yes, in rounds. Each round holds the questions that do not depend on each
+other, each with a recommended answer.
 
 **What does it document?**
 
@@ -40,13 +40,13 @@ based on a meaningful trade-off.
 ## It's working if
 
 - Both `shared-understanding` and `domain-modeling` are invoked explicitly.
-- The developer answers one focused question at a time.
+- The developer answers rounds of numbered questions with recommended answers.
 - Glossary updates and qualifying ADRs are made as decisions become clear.
-- The final statement of intent is explicitly confirmed and saved before `domain-modeling` runs.
+- The developer confirms the shared understanding before `domain-modeling` runs.
 - The documentation workflow reports what it recorded or left unrecorded.
 
 ## Where it fits
 
 This is the documented variant of the engineering interview. Its confirmed
-intent can be handed to a planning or specification skill after the workflow
+shared understanding can be handed to a planning or specification skill after the workflow
 completes.

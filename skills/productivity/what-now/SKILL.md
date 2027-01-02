@@ -43,8 +43,8 @@ along it.
 1. **`workflow-01-shared-understanding-with-docs`** turns an unclear task into
    a **shared understanding** by interview, and records glossary terms and
    ADRs as they resolve. Start here when working in a project with a
-   `GLOSSARY.md`. Use **`shared-understanding`** instead when only the intent
-   should be saved, with no glossary or ADR updates.
+   `GLOSSARY.md`. Use **`shared-understanding`** instead when
+   there should be no glossary or ADR updates.
 2. **Branch: are questions blocked on someone else?** Run
    **`create-questionnaires`** to write the developer and stakeholder
    questionnaires, and return once they are answered.
